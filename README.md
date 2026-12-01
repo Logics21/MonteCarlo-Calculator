@@ -42,7 +42,7 @@ pip install PyQt5 numpy sympy pint matplotlib SALib
 ## Running
 
 ```bash
-python MonteCarlo_Calculator_alt.py
+python MonteCarlo_Calculator.py
 ```
 
 `MonteCarlo_Calculator.py`, `help_text.py` and `annotator.py` must be in the same folder.
